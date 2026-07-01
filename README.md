@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,45:2563eb,100:14b8a6&text=Joseph%20Karam&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Systems%20%2B%20AI%20%2B%20products%20that%20ship&descSize=18&descAlignY=58&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,45:2563eb,100:14b8a6&text=Joseph%20Karam&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Low-level%20AI%20and%20useful%20software&descSize=18&descAlignY=58&animation=fadeIn)
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=CS+Student+%40+UCSC;8x+1st+Place+Hackathon+Winner;Building+LLMs%2C+developer+tools%2C+and+useful+apps;C%2B%2B+when+the+metal+matters%2C+TypeScript+when+the+product+matters)](https://git.io/typing-svg)
 
@@ -47,14 +47,16 @@ Right now I am especially interested in:
 
 </div>
 
-## GitHub Pulse
+## Build Snapshot
 
-<div align="center">
+| Area | Current shape |
+| --- | --- |
+| AI systems | Training loops, tokenizers, inference experiments, and C++ model internals. |
+| Product work | Chat interfaces, maps, music tools, and small apps with real users in mind. |
+| Systems work | CPU kernels, gradient checks, build tooling, and readable low-level code. |
+| Open source | Public repos as working notebooks: demos first, polish where it matters. |
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=zeuzmakessoftware&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true" alt="Joseph's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zeuzmakessoftware&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Joseph's top languages" />
-
-</div>
+![Joseph's contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=zeuzmakessoftware&theme=github-compact&hide_border=true&height=260&custom_title=Contribution%20Graph)
 
 ## How I Build
 
