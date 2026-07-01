@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,45:2563eb,100:14b8a6&text=Joseph%20Karam&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Low-level%20AI%20and%20useful%20software&descSize=18&descAlignY=58&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,45:2563eb,100:14b8a6&text=Joseph%20Karam&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=AI%20software%20from%20kernels%20to%20products&descSize=18&descAlignY=58&animation=fadeIn)
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=CS+Student+%40+UCSC;8x+1st+Place+Hackathon+Winner;Building+LLMs%2C+developer+tools%2C+and+useful+apps;C%2B%2B+when+the+metal+matters%2C+TypeScript+when+the+product+matters)](https://git.io/typing-svg)
 
