@@ -1,174 +1,107 @@
-<svg width="1200" height="1080" viewBox="0 0 1200 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg" x1="80" y1="0" x2="1120" y2="1080" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0B1020"/>
-      <stop offset="0.5" stop-color="#111A2D"/>
-      <stop offset="1" stop-color="#08131B"/>
-    </linearGradient>
-    <linearGradient id="s" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#FB7185"/><stop offset="1" stop-color="#F59E0B"/>
-    </linearGradient>
-    <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#FBBF24"/><stop offset="1" stop-color="#A3E635"/>
-    </linearGradient>
-    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#34D399"/><stop offset="1" stop-color="#22D3EE"/>
-    </linearGradient>
-    <linearGradient id="c" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#60A5FA"/><stop offset="1" stop-color="#A78BFA"/>
-    </linearGradient>
-    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
-      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000000" flood-opacity="0.32"/>
-    </filter>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" stroke="#94A3B8" stroke-opacity="0.055"/>
-    </pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="Joseph Karam's personal projects tier list">
+  <rect width="1200" height="700" fill="#0d1117"/>
 
-  <rect width="1200" height="1080" rx="32" fill="url(#bg)"/>
-  <rect width="1200" height="1080" rx="32" fill="url(#grid)"/>
-  <circle cx="1112" cy="30" r="170" fill="#38BDF8" fill-opacity="0.07"/>
-  <circle cx="60" cy="1030" r="210" fill="#A78BFA" fill-opacity="0.065"/>
-
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-    <text x="64" y="72" fill="#64748B" font-size="15" letter-spacing="4">ZEUZMAKESSOFTWARE / BUILD LOG 090</text>
-    <text x="64" y="126" fill="#F8FAFC" font-size="43" font-weight="800" letter-spacing="-2">PERSONAL PROJECTS, RANKED.</text>
-    <text x="66" y="160" fill="#94A3B8" font-size="17">taste, ambition, usefulness, and how much I learned building it</text>
-
-    <!-- row backplates -->
-    <rect x="48" y="200" width="1104" height="188" rx="22" fill="#FFFFFF" fill-opacity="0.035" stroke="#FB7185" stroke-opacity="0.22"/>
-    <rect x="48" y="406" width="1104" height="188" rx="22" fill="#FFFFFF" fill-opacity="0.035" stroke="#FBBF24" stroke-opacity="0.18"/>
-    <rect x="48" y="612" width="1104" height="188" rx="22" fill="#FFFFFF" fill-opacity="0.035" stroke="#34D399" stroke-opacity="0.18"/>
-    <rect x="48" y="818" width="1104" height="188" rx="22" fill="#FFFFFF" fill-opacity="0.035" stroke="#60A5FA" stroke-opacity="0.18"/>
-
-    <!-- tier badges -->
-    <g filter="url(#shadow)">
-      <rect x="64" y="216" width="132" height="156" rx="18" fill="url(#s)"/>
-      <rect x="64" y="422" width="132" height="156" rx="18" fill="url(#a)"/>
-      <rect x="64" y="628" width="132" height="156" rx="18" fill="url(#b)"/>
-      <rect x="64" y="834" width="132" height="156" rx="18" fill="url(#c)"/>
-    </g>
-    <g fill="#08111F" text-anchor="middle" font-size="82" font-weight="900">
-      <text x="130" y="322">S</text><text x="130" y="528">A</text><text x="130" y="734">B</text><text x="130" y="940">C</text>
-    </g>
-
-    <!-- reusable project card styling is expanded for GitHub SVG compatibility -->
-    <g filter="url(#shadow)">
-      <!-- S -->
-      <g transform="translate(216 216)">
-        <rect width="292" height="156" rx="18" fill="#121B2D" stroke="#334155"/>
-        <rect x="16" y="16" width="52" height="52" rx="14" fill="#FB7185" fill-opacity="0.16"/>
-        <text x="42" y="51" text-anchor="middle" fill="#FDA4AF" font-size="22" font-weight="900">A</text>
-        <text x="82" y="40" fill="#F8FAFC" font-size="21" font-weight="800">army</text>
-        <text x="82" y="63" fill="#94A3B8" font-size="12">C++ · GPT FROM SCRATCH</text>
-        <text x="16" y="104" fill="#CBD5E1" font-size="14">the “I understand the stack”</text>
-        <text x="16" y="126" fill="#CBD5E1" font-size="14">project. absurdly hard to fake.</text>
-      </g>
-      <g transform="translate(524 216)">
-        <rect width="292" height="156" rx="18" fill="#121B2D" stroke="#334155"/>
-        <rect x="16" y="16" width="52" height="52" rx="14" fill="#38BDF8" fill-opacity="0.16"/>
-        <text x="42" y="51" text-anchor="middle" fill="#7DD3FC" font-size="22" font-weight="900">F3</text>
-        <text x="82" y="40" fill="#F8FAFC" font-size="21" font-weight="800">free3chat</text>
-        <text x="82" y="63" fill="#94A3B8" font-size="12">TYPESCRIPT · AI PRODUCT</text>
-        <text x="16" y="104" fill="#CBD5E1" font-size="14">actually useful, actually open,</text>
-        <text x="16" y="126" fill="#CBD5E1" font-size="14">and polished enough to ship.</text>
-      </g>
-      <g transform="translate(832 216)">
-        <rect width="304" height="156" rx="18" fill="#121B2D" stroke="#334155"/>
-        <rect x="16" y="16" width="52" height="52" rx="14" fill="#A3E635" fill-opacity="0.15"/>
-        <text x="42" y="51" text-anchor="middle" fill="#BEF264" font-size="22" font-weight="900">♫</text>
-        <text x="82" y="40" fill="#F8FAFC" font-size="21" font-weight="800">spotipi</text>
-        <text x="82" y="63" fill="#94A3B8" font-size="12">SVELTE · HOME LAB</text>
-        <text x="16" y="104" fill="#CBD5E1" font-size="14">music streaming with a reason</text>
-        <text x="16" y="126" fill="#CBD5E1" font-size="14">to exist. immaculate premise.</text>
-      </g>
-
-      <!-- A -->
-      <g transform="translate(216 422)">
-        <rect width="292" height="156" rx="18" fill="#121B2D" stroke="#334155"/>
-        <rect x="16" y="16" width="52" height="52" rx="14" fill="#FBBF24" fill-opacity="0.14"/>
-        <text x="42" y="51" text-anchor="middle" fill="#FDE047" font-size="22" font-weight="900">Z</text>
-        <text x="82" y="40" fill="#F8FAFC" font-size="21" font-weight="800">zllm</text>
-        <text x="82" y="63" fill="#94A3B8" font-size="12">C++ · LLM INTERNALS</text>
-        <text x="16" y="104" fill="#CBD5E1" font-size="14">because “why not” is a valid</text>
-        <text x="16" y="126" fill="#CBD5E1" font-size="14">reason to build an LLM in C++.</text>
-      </g>
-      <g transform="translate(524 422)">
-        <rect width="292" height="156" rx="18" fill="#121B2D" stroke="#334155"/>
-        <rect x="16" y="16" width="52" height="52" rx="14" fill="#34D399" fill-opacity="0.14"/>
-        <text x="42" y="51" text-anchor="middle" fill="#6EE7B7" font-size="22" font-weight="900">M</text>
-        <text x="82" y="40" fill="#F8FAFC" font-size="21" font-weight="800">mappi</text>
-        <text x="82" y="63" fill="#94A3B8" font-size="12">MAPS · ACCESSIBILITY</text>
-        <text x="16" y="104" fill="#CBD5E1" font-size="14">real-world usefulness beats</text>
-        <text x="16" y="126" fill="#CBD5E1" font-size="14">another weekend CRUD demo.</text>
-      </g>
-      <g transform="translate(832 422)">
-        <rect width="304" height="156" rx="18" fill="#121B2D" stroke="#334155"/>
-        <rect x="16" y="16" width="52" height="52" rx="14" fill="#60A5FA" fill-opacity="0.14"/>
-        <text x="42" y="51" text-anchor="middle" fill="#93C5FD" font-size="22" font-weight="900">MS</text>
-        <text x="82" y="40" fill="#F8FAFC" font-size="21" font-weight="800">minesweep</text>
-        <text x="82" y="63" fill="#94A3B8" font-size="12">ROUTING · SAFETY</text>
-        <text x="16" y="104" fill="#CBD5E1" font-size="14">high-stakes constraints make</text>
-        <text x="16" y="126" fill="#CBD5E1" font-size="14">for interesting engineering.</text>
-      </g>
-
-      <!-- B -->
-      <g transform="translate(216 628)">
-        <rect width="292" height="156" rx="18" fill="#121B2D" stroke="#334155"/>
-        <rect x="16" y="16" width="52" height="52" rx="14" fill="#22D3EE" fill-opacity="0.14"/>
-        <text x="42" y="51" text-anchor="middle" fill="#67E8F9" font-size="19" font-weight="900">BF</text>
-        <text x="82" y="40" fill="#F8FAFC" font-size="20" font-weight="800">babelfish</text>
-        <text x="82" y="63" fill="#94A3B8" font-size="12">LANGUAGE EXPERIMENT</text>
-        <text x="16" y="111" fill="#CBD5E1" font-size="14">weird idea. good weird.</text>
-      </g>
-      <g transform="translate(524 628)">
-        <rect width="292" height="156" rx="18" fill="#121B2D" stroke="#334155"/>
-        <rect x="16" y="16" width="52" height="52" rx="14" fill="#A78BFA" fill-opacity="0.14"/>
-        <text x="42" y="51" text-anchor="middle" fill="#C4B5FD" font-size="21" font-weight="900">P</text>
-        <text x="82" y="40" fill="#F8FAFC" font-size="20" font-weight="800">potluck</text>
-        <text x="82" y="63" fill="#94A3B8" font-size="12">GAME · IN PROGRESS</text>
-        <text x="16" y="111" fill="#CBD5E1" font-size="14">promising. still in the oven.</text>
-      </g>
-      <g transform="translate(832 628)">
-        <rect width="304" height="156" rx="18" fill="#121B2D" stroke="#334155"/>
-        <rect x="16" y="16" width="52" height="52" rx="14" fill="#F472B6" fill-opacity="0.14"/>
-        <text x="42" y="51" text-anchor="middle" fill="#F9A8D4" font-size="20" font-weight="900">SE</text>
-        <text x="82" y="40" fill="#F8FAFC" font-size="19" font-weight="800">sideeffects</text>
-        <text x="82" y="63" fill="#94A3B8" font-size="12">EXPERIMENT · WEB</text>
-        <text x="16" y="111" fill="#CBD5E1" font-size="14">the name carries. solid build.</text>
-      </g>
-
-      <!-- C -->
-      <g transform="translate(216 834)">
-        <rect width="292" height="156" rx="18" fill="#121B2D" stroke="#334155"/>
-        <rect x="16" y="16" width="52" height="52" rx="14" fill="#60A5FA" fill-opacity="0.14"/>
-        <text x="42" y="51" text-anchor="middle" fill="#93C5FD" font-size="19" font-weight="900">CL</text>
-        <text x="82" y="38" fill="#F8FAFC" font-size="17" font-weight="800">coverlettermaker</text>
-        <text x="82" y="63" fill="#94A3B8" font-size="12">AI · UTILITY</text>
-        <text x="16" y="104" fill="#CBD5E1" font-size="14">useful, but the category has</text>
-        <text x="16" y="126" fill="#CBD5E1" font-size="14">since reached saturation.</text>
-      </g>
-      <g transform="translate(524 834)">
-        <rect width="292" height="156" rx="18" fill="#121B2D" stroke="#334155"/>
-        <rect x="16" y="16" width="52" height="52" rx="14" fill="#F59E0B" fill-opacity="0.14"/>
-        <text x="42" y="51" text-anchor="middle" fill="#FCD34D" font-size="18" font-weight="900">DM</text>
-        <text x="82" y="36" fill="#F8FAFC" font-size="16" font-weight="800">dobby-meme-</text>
-        <text x="82" y="56" fill="#F8FAFC" font-size="16" font-weight="800">generator</text>
-        <text x="16" y="104" fill="#CBD5E1" font-size="14">important cultural work.</text>
-        <text x="16" y="126" fill="#CBD5E1" font-size="14">the elf deserved a generator.</text>
-      </g>
-      <g transform="translate(832 834)">
-        <rect width="304" height="156" rx="18" fill="#121B2D" stroke="#334155"/>
-        <rect x="16" y="16" width="52" height="52" rx="14" fill="#A78BFA" fill-opacity="0.14"/>
-        <text x="42" y="51" text-anchor="middle" fill="#C4B5FD" font-size="18" font-weight="900">PP</text>
-        <text x="82" y="36" fill="#F8FAFC" font-size="16" font-weight="800">create-puppeteer-</text>
-        <text x="82" y="56" fill="#F8FAFC" font-size="16" font-weight="800">app</text>
-        <text x="16" y="104" fill="#CBD5E1" font-size="14">tiny tools are still tools.</text>
-        <text x="16" y="126" fill="#CBD5E1" font-size="14">respectfully, C tier.</text>
-      </g>
-    </g>
-
-    <text x="64" y="1045" fill="#64748B" font-size="14">RANKINGS ARE SUBJECT TO VIOLENT CHANGE AFTER THE NEXT COMMIT.</text>
-    <text x="1136" y="1045" text-anchor="end" fill="#38BDF8" font-size="14">JOSEPH KARAM · 2026</text>
+  <!-- TierMaker-style rank column -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#232a36" text-anchor="middle" dominant-baseline="middle">
+    <rect x="0" y="0" width="140" height="140" fill="#ff7f7f"/><text x="70" y="70">S</text>
+    <rect x="0" y="140" width="140" height="140" fill="#ffbf7f"/><text x="70" y="210">A</text>
+    <rect x="0" y="280" width="140" height="140" fill="#ffdf7f"/><text x="70" y="350">B</text>
+    <rect x="0" y="420" width="140" height="140" fill="#ffff7f"/><text x="70" y="490">C</text>
+    <rect x="0" y="560" width="140" height="140" fill="#bfff7f"/><text x="70" y="630">D</text>
   </g>
+
+  <g fill="none" stroke="#30363d" stroke-width="2">
+    <line x1="0" y1="140" x2="1200" y2="140"/>
+    <line x1="0" y1="280" x2="1200" y2="280"/>
+    <line x1="0" y1="420" x2="1200" y2="420"/>
+    <line x1="0" y1="560" x2="1200" y2="560"/>
+    <line x1="140" y1="0" x2="140" y2="700"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#e6edf3">
+    <!-- S -->
+    <g transform="translate(160 20)">
+      <rect width="340" height="100" rx="2" fill="#2a2a2a"/>
+      <rect width="9" height="100" fill="#ff7f7f"/>
+      <text x="29" y="42" font-size="22" font-weight="700">army</text>
+      <text x="29" y="70" font-size="14" fill="#c9d1d9">GPT training stack from scratch in C++</text>
+    </g>
+    <g transform="translate(520 20)">
+      <rect width="340" height="100" rx="2" fill="#2a2a2a"/>
+      <rect width="9" height="100" fill="#ff7f7f"/>
+      <text x="29" y="42" font-size="22" font-weight="700">free3chat</text>
+      <text x="29" y="70" font-size="14" fill="#c9d1d9">Open-source AI chat interface</text>
+    </g>
+
+    <!-- A -->
+    <g transform="translate(160 160)">
+      <rect width="300" height="100" rx="2" fill="#2a2a2a"/>
+      <rect width="9" height="100" fill="#ffbf7f"/>
+      <text x="29" y="42" font-size="22" font-weight="700">spotipi</text>
+      <text x="29" y="70" font-size="14" fill="#c9d1d9">Home-lab music streaming</text>
+    </g>
+    <g transform="translate(480 160)">
+      <rect width="300" height="100" rx="2" fill="#2a2a2a"/>
+      <rect width="9" height="100" fill="#ffbf7f"/>
+      <text x="29" y="42" font-size="22" font-weight="700">zllm</text>
+      <text x="29" y="70" font-size="14" fill="#c9d1d9">An LLM built in C++</text>
+    </g>
+    <g transform="translate(800 160)">
+      <rect width="300" height="100" rx="2" fill="#2a2a2a"/>
+      <rect width="9" height="100" fill="#ffbf7f"/>
+      <text x="29" y="42" font-size="22" font-weight="700">mappi</text>
+      <text x="29" y="70" font-size="14" fill="#c9d1d9">Public accessibility map</text>
+    </g>
+
+    <!-- B -->
+    <g transform="translate(160 300)">
+      <rect width="300" height="100" rx="2" fill="#2a2a2a"/>
+      <rect width="9" height="100" fill="#ffdf7f"/>
+      <text x="29" y="42" font-size="22" font-weight="700">minesweep</text>
+      <text x="29" y="70" font-size="14" fill="#c9d1d9">Safer route finding in Ukraine</text>
+    </g>
+    <g transform="translate(480 300)">
+      <rect width="300" height="100" rx="2" fill="#2a2a2a"/>
+      <rect width="9" height="100" fill="#ffdf7f"/>
+      <text x="29" y="42" font-size="22" font-weight="700">babelfish</text>
+      <text x="29" y="70" font-size="14" fill="#c9d1d9">Language experiment</text>
+    </g>
+    <g transform="translate(800 300)">
+      <rect width="300" height="100" rx="2" fill="#2a2a2a"/>
+      <rect width="9" height="100" fill="#ffdf7f"/>
+      <text x="29" y="42" font-size="22" font-weight="700">potluck</text>
+      <text x="29" y="70" font-size="14" fill="#c9d1d9">Game project in progress</text>
+    </g>
+
+    <!-- C -->
+    <g transform="translate(160 440)">
+      <rect width="300" height="100" rx="2" fill="#2a2a2a"/>
+      <rect width="9" height="100" fill="#ffff7f"/>
+      <text x="29" y="42" font-size="22" font-weight="700">sideeffects</text>
+      <text x="29" y="70" font-size="14" fill="#c9d1d9">Web experiment</text>
+    </g>
+    <g transform="translate(480 440)">
+      <rect width="300" height="100" rx="2" fill="#2a2a2a"/>
+      <rect width="9" height="100" fill="#ffff7f"/>
+      <text x="29" y="42" font-size="20" font-weight="700">coverlettermaker</text>
+      <text x="29" y="70" font-size="14" fill="#c9d1d9">AI cover-letter utility</text>
+    </g>
+    <g transform="translate(800 440)">
+      <rect width="300" height="100" rx="2" fill="#2a2a2a"/>
+      <rect width="9" height="100" fill="#ffff7f"/>
+      <text x="29" y="39" font-size="19" font-weight="700">dobby meme</text>
+      <text x="29" y="63" font-size="19" font-weight="700">generator</text>
+      <text x="29" y="84" font-size="13" fill="#c9d1d9">Exactly what it sounds like</text>
+    </g>
+
+    <!-- D -->
+    <g transform="translate(160 580)">
+      <rect width="380" height="100" rx="2" fill="#2a2a2a"/>
+      <rect width="9" height="100" fill="#bfff7f"/>
+      <text x="29" y="42" font-size="21" font-weight="700">create-puppeteer-app</text>
+      <text x="29" y="70" font-size="14" fill="#c9d1d9">Tiny Puppeteer project scaffolder</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="698" fill="none" stroke="#30363d" stroke-width="2"/>
 </svg>
